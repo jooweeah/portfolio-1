@@ -1,4 +1,4 @@
-# Julia Price — Portfolio
+# Julia Price Portfolio
 
 A personal portfolio site built with React and Vite.
 
